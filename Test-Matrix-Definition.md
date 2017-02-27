@@ -4,7 +4,7 @@
     <th>Test Case</th>
     <th>Steps</th> 
     <th>Data</th>
-    <th>Expected Result</th>
+    <th>Result</th>
   </tr>
   <tr>
     <td>Cell padding specifies the space between the cell content and its borders.</td>
